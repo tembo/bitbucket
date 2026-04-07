@@ -326,3 +326,8 @@ bun run generate
 ## License
 
 MIT
+
+## Because Why Not?
+
+Why do API developers love restaurants with clear menus?
+Because nobody wants a surprise 500 after ordering.

@@ -13,7 +13,7 @@ npm install @tembo-io/bitbucket
 Create a `BitbucketClient` instance and start making requests:
 
 ```ts
-import { BitbucketClient } from "@tembo-io/bitbucket";
+import { BitbucketClient, createClient, createConfig } from "@tembo-io/bitbucket";
 
 const bitbucket = new BitbucketClient({
   client: createClient(
@@ -56,6 +56,8 @@ All methods support Bearer token, Basic auth, and API key authentication.
 **Bearer token (most common):**
 
 ```ts
+import { BitbucketClient, createClient, createConfig } from "@tembo-io/bitbucket";
+
 const bitbucket = new BitbucketClient({
   client: createClient(
     createConfig({
@@ -69,6 +71,8 @@ const bitbucket = new BitbucketClient({
 **Basic auth:**
 
 ```ts
+import { BitbucketClient, createClient, createConfig } from "@tembo-io/bitbucket";
+
 const bitbucket = new BitbucketClient({
   client: createClient(
     createConfig({
@@ -82,6 +86,8 @@ const bitbucket = new BitbucketClient({
 **Dynamic auth (e.g. refreshing tokens):**
 
 ```ts
+import { BitbucketClient, createClient, createConfig } from "@tembo-io/bitbucket";
+
 const bitbucket = new BitbucketClient({
   client: createClient(
     createConfig({
